@@ -1,4 +1,4 @@
-<h1 align="center">Desarrollador Web Full Stack | Estudiante de Ingeniería en Informática | Licenciado en Administración</h1>
+<h1 align="center">Desarrollador Web Full Stack | Estudiante de Ingeniería en Informática</h1>
 
 ###
 
@@ -6,8 +6,7 @@
 
 ###
 <p align="left">
-Hola, soy Roberto👋, desarrollador web full stack y estudiante de Ingeniería en Informática. Con más de 5 años de experiencia en atención al cliente y operaciones administrativos en entornos de Retail, esta trayectoria me ha aportado habilidades interdisciplinarias clave como la resolución de problemas, el trabajo en equipo, la mejora continua y adaptación al cambio.
-En transición al sector IT, con formación complementaria en Programación Web Full Stack en la Universidad Tecnológica Nacional FRBA. 
+Hola, soy Roberto👋. Desarrollador web full stack y estudiante de Ingeniería en Informática, con experiencia en desarrollo de aplicaciones web usando tecnologías como Java, Spring Boot, Node.js, React, JavaScript, Bootstrap y MySQL. Tengo antecedentes académicos como Licenciado en Administración y más de 5 años de experiencia laboral en retail, como auxiliar administrativo y representante de atención al cliente. Esta trayectoria me ha aportado habilidades interdisciplinarias clave como la capacidad analítica, la resolución de problemas, el trabajo en equipo, la adaptación al cambio y la mejora continua.
 <br>
 Busco aportar valor en la transformación digital y seguir creciendo profesionalmente en el ecosistema tecnológico.
 </p>
