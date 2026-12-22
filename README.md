@@ -19,7 +19,7 @@ Busco desarrollarme profesionalmente en el sector IT, aportando mis conocimiento
 <h2>Cursos Complementarios</h2>
 
 - Desarrollo Back-End con Node.js | Agencia de Habilidades para el Futuro - Talento Tech
-- Desarrollo Web con React | Agencia de Habilidades para el Futuro - Talento Tech
+- Desarrollo Front-End con React | Agencia de Habilidades para el Futuro - Talento Tech
 - Experto Universitario en Programación Web Full Stack | Centro de e-Learning UTN BA
 - Desarrollo Back-End con Java | Agencia de Habilidades para el Futuro - Talento Tech
 
