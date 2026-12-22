@@ -6,10 +6,22 @@
 
 ###
 <p align="left">
-Hola, soy Roberto👋. Desarrollador web full stack y estudiante de Ingeniería en Informática, con experiencia en desarrollo de aplicaciones web usando tecnologías como Java, Spring Boot, Node.js, React, JavaScript, Bootstrap y MySQL. Tengo antecedentes académicos como Licenciado en Administración y más de 5 años de experiencia laboral en retail, como auxiliar administrativo y representante de atención al cliente. Esta trayectoria me ha aportado habilidades interdisciplinarias clave como la capacidad analítica, la resolución de problemas, el trabajo en equipo, la adaptación al cambio y la mejora continua.
+Hola, soy Roberto👋. Desarrollador web full stack y estudiante de Ingeniería en Informática, con experiencia en desarrollo de APIs REST y aplicaciones web, usando tecnologías como Java, Spring Boot, Node.js, React, JavaScript, Bootstrap y MySQL. Tengo antecedentes académicos como Licenciado en Administración y más de 5 años de experiencia laboral en retail, como auxiliar administrativo y representante de atención al cliente. Esta trayectoria me ha aportado habilidades interdisciplinarias clave como la capacidad analítica, la resolución de problemas, el trabajo en equipo, la adaptación al cambio y la mejora continua. Estas habilidades son especialmente valiosas en el desarrollo de software, donde puedo combinar conocimientos técnicos y de negocios para comprender necesidades, resolver problemas y desarrollar soluciones que aporten valor.
 <br>
-Busco aportar valor en la transformación digital y seguir creciendo profesionalmente en el ecosistema tecnológico.
+Busco desarrollarme profesionalmente en el sector IT, aportando mis conocimientos en negocios, mi capacidad analítica y mis habilidades técnicas orientadas al desarrollo de soluciones tecnológicas.
 </p>
+
+<h2>Formación Académica</h2>
+
+- Ingeniería en Informática | Universidad Nacional de La Matanza (En curso)
+- Licenciatura en Administración | Universidad Isalud (Graduado)
+
+<h2>Cursos Complementarios</h2>
+
+- Desarrollo Back-End con Node.js | Agencia de Habilidades para el Futuro - Talento Tech
+- Desarrollo Web con React | Agencia de Habilidades para el Futuro - Talento Tech
+- Experto Universitario en Programación Web Full Stack | Centro de e-Learning UTN BA
+- Desarrollo Back-End con Java | Agencia de Habilidades para el Futuro - Talento Tech
 
 <h2>Proyectos</h2>
 
