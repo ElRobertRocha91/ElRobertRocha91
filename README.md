@@ -38,7 +38,7 @@ Busco desarrollarme profesionalmente en el sector IT, aportando mis conocimiento
 - Repositorio: https://github.com/ElRobertRocha91/TechLab
 
 <h4>
-<br>📫 Información de Contacto <br>📧 Correo electrónico: robertoestebanrocha91@gmail.com <br>💻 LinkedIn: https://www.linkedin.com/in/roberto91/
+<br>📫 Información de Contacto <br>📧 Correo electrónico: robertoestebanrocha91@gmail.com <br>💻 LinkedIn: https://www.linkedin.com/in/roberto-esteban-rocha/
 </h4>
 
 ###
