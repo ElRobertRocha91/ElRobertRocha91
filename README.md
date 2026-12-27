@@ -6,8 +6,7 @@
 
 ###
 <p align="left">
-Hola, soy Roberto👋. Desarrollador web full stack y estudiante de Ingeniería en Informática, con experiencia en desarrollo de APIs REST y aplicaciones web, usando tecnologías como Java, Spring Boot, Node.js, React, JavaScript, Bootstrap y MySQL. Tengo antecedentes académicos como Licenciado en Administración y más de 5 años de experiencia laboral en retail, como auxiliar administrativo y representante de atención al cliente. Esta trayectoria me ha aportado habilidades interdisciplinarias clave como la capacidad analítica, la resolución de problemas, el trabajo en equipo, la adaptación al cambio y la mejora continua. Estas habilidades son especialmente valiosas en el desarrollo de software, donde puedo combinar conocimientos técnicos y de negocios para comprender necesidades, resolver problemas y desarrollar soluciones que aporten valor.
-<br>
+Hola, soy Roberto👋. Desarrollador web full stack y estudiante de Ingeniería en Informática, con experiencia en desarrollo de APIs REST y aplicaciones web, usando tecnologías como Java, Spring Boot, Node.js, React, JavaScript, Bootstrap y MySQL. Tengo antecedentes académicos como Licenciado en Administración y más de 5 años de experiencia laboral en retail, como auxiliar administrativo y representante de atención al cliente. Esta trayectoria me ha aportado habilidades interdisciplinarias clave como la capacidad analítica, la resolución de problemas, el trabajo en equipo, la adaptación al cambio y la mejora continua. Estas habilidades se adaptan perfectamente en mi nuevo camino profesional en el desarrollo de software, donde puedo combinar conocimientos técnicos y de negocios para comprender necesidades, resolver problemas y desarrollar soluciones que aporten valor.
 Busco desarrollarme profesionalmente en el sector IT, aportando mis conocimientos en negocios, mi capacidad analítica y mis habilidades técnicas orientadas al desarrollo de soluciones tecnológicas.
 </p>
 
