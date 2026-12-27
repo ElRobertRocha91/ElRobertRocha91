@@ -18,10 +18,10 @@ Busco desarrollarme profesionalmente en el sector IT, aportando mis conocimiento
 
 <h2>Cursos Complementarios</h2>
 
-- Desarrollo Back-End con Node.js | Agencia de Habilidades para el Futuro - Talento Tech <a href="https://openbadgefactory.com/obv3/credentials/e1168ad184e9b51b099f4740c863ac096210f340" target="_blank">Ver</a>
-- Desarrollo Front-End con React | Agencia de Habilidades para el Futuro - Talento Tech
-- Experto Universitario en Programación Web Full Stack | Centro de e-Learning UTN BA
-- Desarrollo Back-End con Java | Agencia de Habilidades para el Futuro - Talento Tech
+- Desarrollo Back-End con Node.js | Agencia de Habilidades para el Futuro - Talento Tech <a href="https://openbadgefactory.com/obv3/credentials/e1168ad184e9b51b099f4740c863ac096210f340" target="_blank">Ver.</a>
+- Desarrollo Front-End con React | Agencia de Habilidades para el Futuro - Talento Tech <a href="https://openbadgefactory.com/obv3/credentials/6144518fd9b38c8b8728bdc947742cee6cd5c67a.html" target="_blank">Ver.</a>
+- Experto Universitario en Programación Web Full Stack | Centro de e-Learning UTN BA <a href="https://validator.centrodeelearning.com/validator/92eabc87-47ae-4332-ab4a-4925369b2cd0" target="_blank">Ver.</a>
+- Desarrollo Back-End con Java | Agencia de Habilidades para el Futuro - Talento Tech <a href="https://openbadgefactory.com/v1/assertion/9a0819c9871dde2af2e471f0d89179f3a5f70bb6.html" target="_blank">Ver.</a>
 
 <h2>Proyectos</h2>
 
